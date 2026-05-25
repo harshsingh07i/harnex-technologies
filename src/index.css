@@ -1,0 +1,46 @@
+@import './styles/fonts.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-[#ededed] text-neutral-800 font-sans overflow-x-hidden selection:bg-orangePrimary/20 selection:text-neutral-900;
+  }
+}
+
+/* Custom glow utilities */
+.glow-text-orange {
+  text-shadow: 0 0 10px rgba(239, 77, 35, 0.4);
+}
+
+.glow-box-orange {
+  box-shadow: 0 0 20px rgba(239, 77, 35, 0.15);
+}
+
+/* Animations */
+@keyframes grid-scroll {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(40px); }
+}
+
+.animate-grid-scroll {
+  animation: grid-scroll 20s linear infinite;
+}
+
+/* Custom light scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #ededed;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border: 2px solid #ededed;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #ef4d23;
+}
